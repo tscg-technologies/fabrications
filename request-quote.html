@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Quote | ABC Fabrication</title>
+  <meta name="description" content="Tell ABC Fabrication about your fabrication project using our interactive demonstration quotation request form.">
+  <meta property="og:title" content="Request a Quote | ABC Fabrication">
+  <meta property="og:description" content="Submit project specifications, quantities, timelines, and reference drawings (demo form).">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-nav="quote" data-base="">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Request a Quote</span>
+        </nav>
+        <h1>Tell Us About Your Fabrication Project</h1>
+        <p>Provide your scope, required service, estimated quantities, and reference drawings below to preview our quotation intake experience.</p>
+      </div>
+    </section>
+
+    <section class="section section-grey" aria-labelledby="quote-form-heading">
+      <div class="container">
+        <div class="detail-layout">
+          <div class="form-panel">
+            <h2 id="quote-form-heading" style="font-size: 1.55rem; margin-bottom: 0.5rem;">Project Quotation Form</h2>
+            <div class="demo-notice">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+              <span><strong>Demonstration Form:</strong> No actual quotation request or file is transmitted externally.</span>
+            </div>
+
+            <form id="quote-form" data-demo-form="quote" novalidate>
+              <div class="form-grid form-grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="quote-name">Full Name <span class="required-mark">*</span></label>
+                  <input class="form-control" id="quote-name" name="fullName" type="text" placeholder="Enter your full name" required>
+                  <span class="field-error" data-error-for="quote-name"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="quote-company">Company Name</label>
+                  <input class="form-control" id="quote-company" name="company" type="text" placeholder="Your organization (optional)">
+                  <span class="field-error" data-error-for="quote-company"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="quote-email">Email Address <span class="required-mark">*</span></label>
+                  <input class="form-control" id="quote-email" name="email" type="email" placeholder="name@company.example" required>
+                  <span class="field-error" data-error-for="quote-email"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="quote-phone">Phone Number <span class="required-mark">*</span></label>
+                  <input class="form-control" id="quote-phone" name="phone" type="tel" placeholder="+1 555 010 0000" required>
+                  <span class="field-error" data-error-for="quote-phone"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="quote-service">Required Service <span class="required-mark">*</span></label>
+                  <select class="form-control" id="quote-service" name="service" required>
+                    <option value="">Select required service</option>
+                    <option value="Structural Steel Fabrication">Structural Steel Fabrication</option>
+                    <option value="Custom Metal Fabrication">Custom Metal Fabrication</option>
+                    <option value="Industrial Fabrication">Industrial Fabrication</option>
+                    <option value="Sheet Metal Fabrication">Sheet Metal Fabrication</option>
+                    <option value="Welding Services">Welding Services</option>
+                    <option value="Stainless Steel Fabrication">Stainless Steel Fabrication</option>
+                    <option value="Metal Cutting & Bending">Metal Cutting &amp; Bending</option>
+                    <option value="Custom Fabrication Solutions">Custom Fabrication Solutions</option>
+                  </select>
+                  <span class="field-error" data-error-for="quote-service"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="quote-location">Project Location <span class="required-mark">*</span></label>
+                  <input class="form-control" id="quote-location" name="location" type="text" placeholder="City / Industrial Zone" required>
+                  <span class="field-error" data-error-for="quote-location"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="quote-quantity">Estimated Quantity <span class="required-mark">*</span></label>
+                  <input class="form-control" id="quote-quantity" name="quantity" type="text" placeholder="e.g., 25 units, 12 assemblies, 4 tons" required>
+                  <span class="field-error" data-error-for="quote-quantity"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="quote-timeline">Preferred Timeline <span class="required-mark">*</span></label>
+                  <select class="form-control" id="quote-timeline" name="timeline" required>
+                    <option value="">Select preferred timeline</option>
+                    <option value="Within 2 Weeks">Within 2 Weeks</option>
+                    <option value="2 - 4 Weeks">2 &ndash; 4 Weeks</option>
+                    <option value="1 - 2 Months">1 &ndash; 2 Months</option>
+                    <option value="Flexible / Planning Stage">Flexible / Planning Stage</option>
+                  </select>
+                  <span class="field-error" data-error-for="quote-timeline"></span>
+                </div>
+
+                <div class="form-group full-span">
+                  <label class="form-label" for="quote-description">Project Description <span class="required-mark">*</span></label>
+                  <textarea class="form-control" id="quote-description" name="description" placeholder="Specify metal type (carbon steel, stainless steel, aluminum), thickness, finish preferences, and assembly notes..." required></textarea>
+                  <span class="field-error" data-error-for="quote-description"></span>
+                </div>
+
+                <div class="form-group full-span">
+                  <label class="form-label" for="quote-file">Drawing or Reference File Upload (Optional)</label>
+                  <div class="file-upload-box">
+                    <input id="quote-file" name="drawingFile" type="file" accept=".pdf,.dwg,.dxf,.step,.stp,.iges,.igs,.png,.jpg,.jpeg">
+                    <p class="form-hint" style="margin-top: 0.5rem;">Accepted formats: PDF, DWG, DXF, STEP, STP, IGES, PNG, JPG (Max 10 MB, demo local validation only)</p>
+                    <div class="file-preview">
+                      <span class="file-preview-name"></span>
+                      <button type="button" class="file-clear-btn">Remove</button>
+                    </div>
+                  </div>
+                  <span class="field-error" data-error-for="quote-file"></span>
+                </div>
+
+                <div class="form-group full-span">
+                  <button class="btn btn-primary" type="submit">Submit Demo Quote Request</button>
+                </div>
+              </div>
+
+              <div class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <aside aria-label="Quotation Guidance">
+            <div class="sidebar-card">
+              <h3>Helpful Details to Include</h3>
+              <p style="font-size: 0.92rem;">Sharing clear specifications helps fabrication teams scope materials and workshop operations accurately:</p>
+              <ul class="check-list" style="margin-bottom: 0;">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Preferred material grade and thickness</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Overall dimensions or reference CAD/PDF drawings</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Surface finish (raw, primer coated, or brushed)</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Estimated order quantity and target schedule</span></li>
+              </ul>
+            </div>
+
+            <div class="sidebar-card">
+              <h3>Direct Demo Contact</h3>
+              <p style="font-size: 0.92rem; margin-bottom: 0.6rem;"><strong>Phone:</strong> +1 (555) 014-8920 (Demo)</p>
+              <p style="font-size: 0.92rem; margin-bottom: 0.6rem;"><strong>Email:</strong> enquiries@abcfabrication-demo.example</p>
+              <p style="font-size: 0.92rem;"><strong>Hours:</strong> Mon &ndash; Sat, 8:00 AM &ndash; 6:00 PM</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
